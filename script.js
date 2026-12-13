@@ -1,1 +1,5 @@
-"function validate() { ... }" 
+function validate() { console.log("YO HELLO~~~")}
+
+
+
+
